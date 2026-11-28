@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Lantern — Real Black Friday 2026 Deals, Checked Today</title>
+<meta name="description" content="Deal Lantern finds real Black Friday and Cyber Monday 2026 deals at Amazon, Walmart, Best Buy, Target and the Google Store — every price checked 28 Nov 2026, with an honest verdict on each deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%235b2a6e'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f2a007'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="lantern" aria-hidden="true">◐</span>
+    <div>
+      <h1>Deal Lantern</h1>
+      <p class="tagline">Real Black Friday + Cyber Monday deals, checked today — no inflated stickers.</p>
+    </div>
+  </div>
+  <button id="themeToggle" type="button" aria-label="Toggle dark theme">Dark mode</button>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>Black Friday 2026, sorted by what actually saves you money</h2>
+    <p class="hero-sub">Every deal below was read from a deals source that names its store on <strong>28 Nov 2026</strong>. Each card shows the sale price, the usual price, the discount, when it was checked — and an honest verdict: new low, strong price, or routine sale.</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </section>
+
+  <section class="toolbar" aria-label="Search and filter deals">
+    <input id="searchBox" type="search" placeholder="Search a product, e.g. AirPods, LEGO, TV…" aria-label="Search deals" autocomplete="off">
+    <select id="categoryFilter" aria-label="Filter by category"></select>
+    <select id="storeFilter" aria-label="Filter by store"></select>
+    <select id="discountFilter" aria-label="Filter by discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sortSelect" aria-label="Sort deals">
+      <option value="discount">Sort: biggest discount</option>
+      <option value="saving">Sort: biggest saving ($)</option>
+      <option value="price-asc">Sort: lowest price</option>
+      <option value="price-desc">Sort: highest price</option>
+      <option value="newlow">Sort: new lows first</option>
+    </select>
+  </section>
+
+  <p class="count" id="resultCount" aria-live="polite"></p>
+
+  <section id="detailView" class="detail" hidden aria-label="Deal detail"></section>
+
+  <section id="dealList" class="grid" aria-label="Deals"></section>
+
+  <section class="how">
+    <h2>How a deal earns its verdict</h2>
+    <ul>
+      <li><span class="badge new-low">NEW LOW</span> — the lowest price the sources have tracked for this product.</li>
+      <li><span class="badge strong">STRONG</span> — a deep cut (usually 30%+ or $100+) on a product that rarely goes this low.</li>
+      <li><span class="badge routine">ROUTINE</span> — a real cut, but a modest one, or a price this product hits in most sales.</li>
+    </ul>
+    <p>Prices were read on 28 Nov 2026 from The Shortcut, TradingView / Benzinga, Popular Science, Home Automation Weekly, 9to5Google and Yahoo Shopping. Prices can change and items sell out — confirm the price at checkout. Store links open the store’s search for the exact product.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal Lantern — an original deal finder built for Black Friday 2026. Not affiliated with Amazon, Walmart, Best Buy, Target or Google. All prices in USD.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
